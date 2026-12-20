@@ -1,0 +1,23 @@
+
+name: Funny Animal Factory
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 2 * * *"
+    - cron: "0 15 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  factory:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start Factory
+        run: |
+          echo "Funny Animal Factory started!"
+          echo "Checking cloud automation..."
+          date -u
+          echo "Next step: video generation and publishing"
